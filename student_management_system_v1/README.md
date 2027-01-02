@@ -1,6 +1,6 @@
-# Student Management System (Version 1)
+# Student Management System
 
-This is the first version of my first python project. Please keep in my mind that i am a beginner in this language, treat the project as such.
+A simple, menu-based Student Management System written in beginner-friendly Python.
 
 ## Features
 
@@ -14,19 +14,29 @@ This is the first version of my first python project. Please keep in my mind tha
 
 - Variables and basic data types
 - `input()` and `print()`
-- Conditions (`if`, `elif`, `else`)
+- Conditions (`if`, `elif`, and `else`)
 - Loops (`while` and `for`)
 - Lists
 - Dictionaries
 - Functions
+- Classes and objects
 
 ## Project structure
 
 ```text
-student_management_system_v1/
+student_management_system/
 ├── main.py
-└── README.md
+├── student.py
+├── management.py
+├── README.md
+└── .gitignore
 ```
+
+### What each Python file does
+
+- `main.py`: Shows the menu, gets the user's choice, and starts the program.
+- `student.py`: Defines the `Student` class. Each student object stores its information in a dictionary.
+- `management.py`: Defines the `StudentManagementSystem` class and contains the add, view, update, and delete operations.
 
 ## How to run
 
@@ -38,16 +48,18 @@ student_management_system_v1/
 python main.py
 ```
 
-If your system uses the Python launcher, you can run:
+On some Windows installations, use:
 
 ```bash
 py main.py
 ```
 
-## Important note
+## How the data is stored
 
-This is Version 1, created to practise functions and basic Python concepts.
-Student records are stored in a list while the program is running. They are
-not saved permanently, so the records disappear when the program closes.
+The management-system object has a list named `students`. Each item in that list is a `Student` object. Each Student object has a dictionary named `details`, containing the student's ID, name, age, and department.
 
-I will add the concpets of classes and objects (OOP), and more advanced project organization as I strengthen my grasp on the language. 
+Records are stored only while the program is running. They are not saved permanently, so they disappear when the program closes. File storage or a database can be added in a later version.
+
+## Note
+
+This project is intentionally kept simple so that a beginner can understand and explain the code. It uses no external Python libraries.
