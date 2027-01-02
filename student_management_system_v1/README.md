@@ -59,7 +59,3 @@ py main.py
 The management-system object has a list named `students`. Each item in that list is a `Student` object. Each Student object has a dictionary named `details`, containing the student's ID, name, age, and department.
 
 Records are stored only while the program is running. They are not saved permanently, so they disappear when the program closes. File storage or a database can be added in a later version.
-
-## Note
-
-This project is intentionally kept simple so that a beginner can understand and explain the code. It uses no external Python libraries.
